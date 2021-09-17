@@ -9,6 +9,7 @@
 ### Users have a profile page
 ### Users can store contact information
 ### Users can view and edit their reservations
+### Users can view and edit their reviews
 
 
 # Reservations
@@ -23,5 +24,11 @@
 
 # Restaurant View
 ### Any user can view a restaurants page
+### Any user can view the reviews
 ### Logged-in users can make reservations from the view page
 ### Guest users will be prompted to login upon reservation attempt
+
+# Reviews
+### Logged-in users can leave reviews after their reservation
+### Guest users cannot leave reservations
+### Logged-in users can edit or delete their reviews
