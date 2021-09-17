@@ -22,3 +22,6 @@
 
 
 # Restaurant View
+### Any user can view a restaurants page
+### Logged-in users can make reservations from the view page
+### Guest users will be prompted to login upon reservation attempt
