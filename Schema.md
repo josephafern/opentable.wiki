@@ -17,3 +17,23 @@
 | id       | integer   | not null, primary key          |
 | name     | string    | not null                       |
 | owner_id | integer   | not null, indexed, foreign key |
+
+# Reservations
+
+| col name      | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| maker_id      | integer   | not null, indexed, foreign key |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| time_of_res   | datetime  | not null                       |
+
+# Reviews
+
+| col name      | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| author_id     | integer   | not null, indexed, foreign key |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| title         | string    | not null                       |
+| body          | text      | not null                       |
+| rating        | integer   | not null                       |
