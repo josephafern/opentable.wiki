@@ -9,3 +9,11 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+# Restaurants
+
+| col name | data type | details                        |
+|----------|-----------|--------------------------------|
+| id       | integer   | not null, primary key          |
+| name     | string    | not null                       |
+| owner_id | integer   | not null, indexed, foreign key |
