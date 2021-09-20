@@ -18,6 +18,8 @@
 | name     | string    | not null                       |
 | owner_id | integer   | not null, indexed, foreign key |
 
+* owner_id references users
+
 # Reservations
 
 | col name      | data type | details                        |
@@ -26,6 +28,10 @@
 | maker_id      | integer   | not null, indexed, foreign key |
 | restaurant_id | integer   | not null, indexed, foreign key |
 | time_of_res   | datetime  | not null                       |
+
+* reservations is a joins table
+* maker_id references users
+* restaurant_id references restaurants
 
 # Reviews
 
@@ -37,3 +43,7 @@
 | title         | string    | not null                       |
 | body          | text      | not null                       |
 | rating        | integer   | not null                       |
+
+* reviews is a joins table
+* author_id references users
+* restaurant_id references restaurants
