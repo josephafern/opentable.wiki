@@ -1,20 +1,20 @@
 #Frontend Routes
 *`/`
-  * `Home`
+    * `Home`
 *`/login`
-  *`NewSessionForm`
+    *`NewSessionForm`
 *`/signup`
-  *`NewUserForm`
+    *`NewUserForm`
 *`/users/:userId`
-  *`UserProfile`
-  *`ReviewsIndex`
-    *`ReviewShowItem`
+    *`UserProfile`
+    *`ReviewsIndex`
+      *`ReviewShowItem`
 *`/restaurants`
-  *`RestaurantsIndex`
+    *`RestaurantsIndex`
 *`/restaurants/:restaurantId`
-  *`RestaurantProfile`
-    *`RestaurantReviewIndex
-      *`RestaurantReviewItem`
+    *`RestaurantProfile`
+      *`RestaurantReviewIndex
+        *`RestaurantReviewItem`
 *`/reviews/:reviewId`
-  *`ReviewShowItem`
+    *`ReviewShowItem`
 
