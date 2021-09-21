@@ -6,8 +6,6 @@ entities: {
       id: 1,
       username: 'joeyafer',
       email: 'joey.a.fern@gmail.com'
-      passwordDigest: 'sdfbsakjdfhkajsdh',
-      sessionToken: 'jashdfbhjsbbf'
     },
     2: {
       ...
