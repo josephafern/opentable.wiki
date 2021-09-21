@@ -15,7 +15,9 @@ entities: {
     1: {
       id: 1,
       name: 'Carmine's',
-      ownerId: 1
+      ownerId: 1,
+      description: 'Best Italian in NYC',
+      cuisine: 'Italian'
     }
     2: {
       ...
