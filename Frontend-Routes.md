@@ -1,4 +1,3 @@
-# Frontend Routes
 * `/`
     * `Home`
 * `/login`
