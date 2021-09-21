@@ -13,5 +13,6 @@
 * `DELETE /api/restaurants/:restaurantId` - deletes restaurant
 ### reviews
 * `GET /api/reviews/:reviewId` - show page for individual review
+* `POST /api/reviews` - creates a new review
 * `DELETE /api/reviews/:reviewId` - deletes review 
 
