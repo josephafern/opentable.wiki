@@ -1,8 +1,8 @@
 # Frontend Routes
 * `/`
-    `Home`
-*`/login`
-    *`NewSessionForm`
+    * `Home`
+* `/login`
+    * `NewSessionForm`
 *`/signup`
     *`NewUserForm`
 *`/users/:userId`
