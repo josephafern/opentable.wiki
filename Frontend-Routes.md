@@ -13,7 +13,7 @@
     * `RestaurantsIndex`
 * `/restaurants/:restaurantId`
     * `RestaurantProfile`
-      * `RestaurantReviewIndex
+      * `RestaurantReviewIndex`
         * `RestaurantReviewItem`
 * `/reviews/:reviewId`
     * `ReviewShowItem`
