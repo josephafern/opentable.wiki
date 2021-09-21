@@ -17,6 +17,7 @@
 | id       | integer   | not null, primary key          |
 | name     | string    | not null                       |
 | owner_id | integer   | not null, indexed, foreign key |
+| description | string | not null                       |
 
 * owner_id references users
 
