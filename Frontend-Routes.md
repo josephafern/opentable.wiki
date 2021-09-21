@@ -1,5 +1,5 @@
 # Frontend Routes
-*`/`
+* `/`
     `Home`
 *`/login`
     *`NewSessionForm`
