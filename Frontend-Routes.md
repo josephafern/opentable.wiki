@@ -1,6 +1,6 @@
-#Frontend Routes
+# Frontend Routes
 *`/`
-    * `Home`
+    `Home`
 *`/login`
     *`NewSessionForm`
 *`/signup`
