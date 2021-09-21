@@ -19,7 +19,7 @@
 * Guest users cannot access of save reservations
 
 # Restaurant Search
-* Any user can search for restaurants based on location or name
+* Any user can search for restaurants based on location, name or cuisine type
 * Any user can see a list of results based on the search
 
 
